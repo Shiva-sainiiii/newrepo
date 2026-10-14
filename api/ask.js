@@ -125,7 +125,7 @@ export default async function handler(req, res) {
         }
 
         const openRouterBody = {
-            model:       "nvidia/nemotron-3-nano-30b-a3b:free",
+            model:       "nvidia/nemotron-3-ultra-550b-a55b:free",
             messages: [
                 { role: "system", content: systemPrompt },
                 ...outgoingMessages
